@@ -3,7 +3,7 @@
 
 
 ## VR을 활용한 장애인 맞춤형 직무교육 시스템
- 해당 시스템은 **"VR application"** **"Youtube API + WebGL"** **"Google Cardboard + Smart Phone"** 등 총 3가지 모듈로 이루어진 하나의 직무교육 체계입니다. 이제부터 저희가 개발한 시스템을 본격적으로 파헤쳐봅시다.
+ 해당 시스템은 **"VR application"**, **"Youtube API + WebGL"**, **"Google Cardboard + Smart Phone"** 등 총 3가지 모듈로 이루어진 하나의 직무교육 체계입니다. 이제부터 저희가 개발한 시스템을 본격적으로 파헤쳐봅시다.
 
 ## 시스템 구성
 ### VR 어플리케이션
