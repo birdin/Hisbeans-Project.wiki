@@ -9,7 +9,7 @@
 ### VR 어플리케이션
 Unity로 개발한 저희 어플은 다음의 컨텐츠들을 제공하며 VR 직무교육 시스템의 중심 역할을 하고 있습니다. 후에 “컨텐츠 설명” 부분에서 더 자세히 다뤄 볼 예정입니다.
 
- ![컨텐츠 요약](https://drive.google.com/uc?id=0B4pRF3c1JNPsamN2RmVPeDlDQ0U)
+ ![컨텐츠 요약](https://drive.google.com/uc?id=0B4pRF3c1JNPsMjhMaDllQ1dmMGs)
 
 ### Youtube API + WebGL 기술
 이 기술은 쉽게 말해서 어플에 유투브 영상을 불러오는 기술로, 이 기술 덕분에 우리 어플리케이션에 용량 걱정없이 교육 컨텐츠 영상을 불러올 수 있었습니다. 해당 기술에 대해서도 “프로젝트 핵심 알고리즘 설명” 부분에서 더욱 자세히 다룰 예정이니 궁금하시겠지만 조금 이따 만나봅시다!
